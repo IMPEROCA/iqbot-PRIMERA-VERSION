@@ -1,0 +1,38 @@
+iq_email: "imperoka.97@gmail.com"
+iq_password: "crossfire14"
+
+
+# Elige: "PRACTICE" (demo) | "TOURNAMENT" (torneo) | "REAL" (real)
+account_type: "PRACTICE"
+
+asset: "EURUSD"
+mode: "signals_only"
+market: "both"          # "binary" | "digital" | "both"
+
+poll_seconds: 10
+
+elite:
+  rsi_period: 14
+  smooth_k: 3
+  d_period: 3
+  overbought: 80
+  oversold: 20
+  k_period_map:
+    "60": 10
+    "300": 13
+    "900": 15
+
+atr:
+  period: 14
+  ma_period: 20
+  no_trade_below_ratio: 0.90
+  expiry_5m_ratio: 1.20
+
+zones:
+  near_ema20_atr_mult: 0.30
+  near_ema100_atr_mult: 0.35
+
+antifail:
+  signal_valid_bars: 2
+  spike_range_atr_mult: 2.5
+  cooldown_minutes: 8
